@@ -12,6 +12,9 @@
   --color-error: #dc2626;
   --color-success: #16a34a;
 
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    sans-serif;
+
   /* Shared spacing and shape keep sections and controls consistent. */
   --space-xs: 0.5rem;
   --space-sm: 0.75rem;
@@ -78,8 +81,7 @@ body {
   min-height: 100vh;
   background: var(--color-bg);
   color: var(--color-text);
-  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    sans-serif;
+  font-family: var(--font-body);
   line-height: 1.6;
   transition: background var(--transition-fast), color var(--transition-fast);
 }
@@ -597,6 +599,7 @@ footer nav {
   .nav-menu {
     display: flex;
     position: static;
+    margin-inline-start: auto;
     flex-direction: row;
     align-items: center;
     gap: 0.25rem;

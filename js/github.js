@@ -181,9 +181,9 @@ const renderProjects = () => {
       .map((repository) => {
         const {
           name = 'untitled',
-          description = '설명이 없습니다.',
+          description,
           html_url = '#',
-          language = '언어 미지정',
+          language,
           stargazers_count = 0,
           forks_count = 0,
         } = repository;
@@ -195,8 +195,8 @@ const renderProjects = () => {
         return `
           <article class="project-card">
             <h3>${escapeHTML(name)}</h3>
-            <p>${escapeHTML(description)}</p>
-            <p>언어: ${escapeHTML(language)}</p>
+            <p>${escapeHTML(description?.trim() || '설명이 없습니다.')}</p>
+            <p>언어: ${escapeHTML(language?.trim() || '언어 미지정')}</p>
             <p>Stars: ${Number(stargazers_count)}</p>
             <p>Forks: ${Number(forks_count)}</p>
             <a href="${escapeHTML(projectUrl)}" target="_blank" rel="noopener noreferrer">GitHub에서 보기</a>
