@@ -170,9 +170,6 @@ stateDiagram-v2
 - `classList`
 - `textContent`
 - `innerHTML`
-- arrow function
-- destructuring
-- template literal
 - `map`
 - `forEach`
 - `fetch`
@@ -180,8 +177,6 @@ stateDiagram-v2
 - `try/catch`
 
 이벤트는 각 기능 파일에서 `addEventListener`로 직접 등록합니다. 요소 수가 적어 공통 이벤트 바인더보다 기능의 시작점이 드러나는 구성을 택했습니다. 실제 중복이 늘어날 때 공통 유틸로 추출할 수 있습니다.
-
-공통 바인더는 여러 기능에서 같은 대상 선택·이벤트 연결·해제 패턴이 반복될 때 도입합니다. 동적으로 생성되는 요소가 많아지면 부모 요소의 이벤트 위임도 검토하되, 서로 다른 기능의 이벤트를 무조건 하나로 묶지는 않습니다.
 
 ## 10. Interaction 기준값
 
